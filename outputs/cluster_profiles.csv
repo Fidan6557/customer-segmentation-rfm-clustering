@@ -1,0 +1,4 @@
+Cluster,Customers,Recency_mean,Recency_median,Frequency_mean,Frequency_median,Monetary_mean,Monetary_median,Share,Segment,Recommended_action
+2,762,17.80971128608924,10.0,13.433070866141732,10.0,7963.572913385828,3718.225,0.17565698478561548,Champions,"Protect: recognition, early access, premium loyalty benefits."
+0,1700,43.70764705882353,30.0,3.374705882352941,3.0,1257.1342370588236,974.53,0.39188566159520516,Promising,Convert: onboarding and a timely second-purchase incentive.
+1,1876,168.34648187633263,159.5,1.3640724946695095,1.0,363.4531615138593,297.35,0.43245735361917936,Hibernating,Reactivate cheaply; suppress after repeated non-response.

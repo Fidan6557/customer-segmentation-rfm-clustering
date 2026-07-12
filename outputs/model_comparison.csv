@@ -1,0 +1,4 @@
+method,clusters,silhouette,coverage
+K-Means,3,0.33720826318305847,1.0
+Ward hierarchical,2,0.4113075721670595,1.0
+DBSCAN,2,0.572415178468653,0.991701244813278
